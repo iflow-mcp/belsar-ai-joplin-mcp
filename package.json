@@ -1,12 +1,12 @@
 {
-  "name": "@belsar-ai/joplin-mcp",
+  "name": "@iflow-mcp/belsar-ai-joplin-mcp",
   "version": "2.3.0",
   "type": "module",
   "description": "Model Context Protocol (MCP) server for Joplin note-taking app",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "bin": {
-    "joplin-mcp": "dist/cli.js"
+    "iflow-mcp_belsar-ai-joplin-mcp": "dist/cli.js"
   },
   "files": [
     "dist",
